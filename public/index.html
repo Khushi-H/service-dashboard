@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Service health, this morning</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Service health</h1>
+        <p id="subtitle" class="muted"></p>
+      </div>
+      <form id="filters" aria-label="Filters">
+        <label
+          >Search <input id="q" type="search" placeholder="service name"
+        /></label>
+        <label
+          >Service
+          <select id="service">
+            <option value="">All services</option>
+          </select></label
+        >
+        <label>From <input id="from" type="date" /></label>
+        <label>To <input id="to" type="date" /></label>
+        <button type="button" id="reset-filters">Reset</button>
+      </form>
+    </header>
+
+    <div id="banner" class="banner" hidden></div>
+    <div id="error" class="banner critical" hidden></div>
+
+    <section id="kpis" class="kpis" aria-label="Key numbers"></section>
+
+    <section aria-label="What stands out">
+      <h2>What stands out</h2>
+      <ul id="insights" class="insights"></ul>
+    </section>
+
+    <section aria-label="Services">
+      <h2>
+        Services
+        <span class="muted small">(worst first; click a row to filter)</span>
+      </h2>
+      <div class="tablewrap">
+        <table id="services">
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Status</th>
+              <th class="num">Error rate</th>
+              <th class="num">Last 7d vs prior</th>
+              <th class="num">Latency</th>
+              <th class="num">Requests</th>
+              <th class="num">Cost (USD)</th>
+              <th>Daily errors</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="charts" aria-label="Trends">
+      <div>
+        <h2>Error rate by day</h2>
+        <div id="chart-err"></div>
+      </div>
+      <div>
+        <h2>Latency by day (ms)</h2>
+        <div id="chart-lat"></div>
+      </div>
+    </section>
+
+    <details id="quality">
+      <summary>Data quality: what was fixed or dropped</summary>
+      <div id="quality-body"></div>
+    </details>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

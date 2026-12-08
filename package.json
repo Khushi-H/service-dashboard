@@ -1,0 +1,12 @@
+{
+  "name": "service-dashboard",
+  "version": "1.0.0",
+  "description": "Morning dashboard for 30 days of service usage data",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "generate-sample": "node scripts/generate-sample.js"
+  }
+}

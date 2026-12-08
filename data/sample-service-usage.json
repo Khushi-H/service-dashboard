@@ -1,0 +1,1682 @@
+[
+ {
+  "service": "auth",
+  "date": "2026-11-08",
+  "requests": 111084,
+  "errors": 335,
+  "latency_ms": 91
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-09",
+  "requests": 110012,
+  "errors": 407,
+  "latency_ms": 81
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-10",
+  "requests": 118102,
+  "errors": 364,
+  "latency_ms": 97
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-11",
+  "requests": 137807,
+  "errors": 668,
+  "latency_ms": 90
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-12",
+  "requests": 125112,
+  "errors": 609,
+  "latency_ms": 92
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-13",
+  "requests": 105267,
+  "errors": 330,
+  "latency_ms": 98
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-14",
+  "requests": 135284,
+  "errors": 668,
+  "latency_ms": 91
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-15",
+  "requests": 108499,
+  "errors": 447,
+  "latency_ms": 86
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-16",
+  "requests": 135952,
+  "errors": 649,
+  "latency_ms": 84
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-17",
+  "requests": 131858,
+  "errors": 517,
+  "latency_ms": 82
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-18",
+  "requests": 102808,
+  "errors": 420,
+  "latency_ms": 96
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-19",
+  "requests": 132432,
+  "errors": 587,
+  "latency_ms": 88
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-20",
+  "requests": 123084,
+  "errors": 550,
+  "latency_ms": 94
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-21",
+  "requests": 127870,
+  "errors": 662,
+  "latency_ms": 89
+ },
+ {
+  "service": "auth",
+  "date": "2026/11/22",
+  "requests": 105525,
+  "errors": 344,
+  "latency_ms": 89
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-23",
+  "requests": 106572,
+  "errors": 495,
+  "latency_ms": 92
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-24",
+  "requests": 130967,
+  "errors": 489,
+  "latency_ms": 85
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-25",
+  "requests": 111794,
+  "errors": 318,
+  "latency_ms": 86
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-26",
+  "requests": 114023,
+  "errors": 561,
+  "latency_ms": 98
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-27",
+  "requests": 108937,
+  "errors": 533,
+  "latency_ms": 91
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-28",
+  "requests": 114121,
+  "errors": 406,
+  "latency_ms": 83
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-29",
+  "requests": 137279,
+  "errors": 418,
+  "latency_ms": 98
+ },
+ {
+  "service": "auth",
+  "date": "2026-11-30",
+  "requests": 131006,
+  "errors": 503,
+  "latency_ms": 94
+ },
+ {
+  "service": "auth",
+  "date": "2026-12-01",
+  "requests": 113040,
+  "errors": 349,
+  "latency_ms": 90
+ },
+ {
+  "service": "auth",
+  "date": "2026-12-02",
+  "requests": 106225,
+  "errors": 360,
+  "latency_ms": 92
+ },
+ {
+  "service": "auth",
+  "date": "2026-12-03",
+  "requests": 127122,
+  "errors": 506,
+  "latency_ms": 85
+ },
+ {
+  "service": "auth",
+  "date": "2026-12-04",
+  "requests": 110183,
+  "errors": 492,
+  "latency_ms": 97
+ },
+ {
+  "service": "auth",
+  "date": "2026-12-05",
+  "requests": 131411,
+  "errors": 588,
+  "latency_ms": 96
+ },
+ {
+  "service": "auth",
+  "date": "2026-12-06",
+  "requests": 116459,
+  "errors": 369,
+  "latency_ms": 83
+ },
+ {
+  "service": "auth",
+  "date": "2026-12-07",
+  "requests": 121433,
+  "errors": 530,
+  "latency_ms": 99
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-08",
+  "requests": 58667,
+  "errors": 808,
+  "latency_ms": 217
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-09",
+  "requests": 51820,
+  "errors": 464,
+  "latency_ms": 234
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-10",
+  "requests": 68617,
+  "errors": 971,
+  "latency_ms": 205
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-11",
+  "requests": 57959,
+  "errors": 605,
+  "latency_ms": 220
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-12",
+  "requests": 66137,
+  "errors": 991,
+  "latency_ms": 207
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-13",
+  "requests": 56689,
+  "errors": 693,
+  "latency_ms": 210
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-14",
+  "requests": 58270,
+  "errors": 495,
+  "latency_ms": 227
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-15",
+  "requests": 57600,
+  "errors": 681,
+  "latency_ms": 209
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-16",
+  "requests": 61683,
+  "errors": 829,
+  "latency_ms": 222
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-17",
+  "requests": 61864,
+  "errors": 623,
+  "latency_ms": 215
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-18",
+  "requests": 58530,
+  "errors": 886,
+  "latency_ms": 208
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-19",
+  "requests": 67575,
+  "errors": 1030,
+  "latency_ms": 223
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-20",
+  "requests": 67647,
+  "errors": 581,
+  "latency_ms": 209
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-21",
+  "requests": 60739,
+  "errors": 730,
+  "latency_ms": 240
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-22",
+  "requests": 68639,
+  "errors": 926,
+  "latency_ms": 234
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-23",
+  "requests": 56559,
+  "errors": 705,
+  "latency_ms": 228
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-24",
+  "requests": 51894,
+  "errors": 563,
+  "latency_ms": 218
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-25",
+  "requests": 64794,
+  "errors": 998,
+  "latency_ms": 200
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-26",
+  "requests": 61362,
+  "errors": 649,
+  "latency_ms": 226
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-27",
+  "requests": 63023,
+  "errors": 742,
+  "latency_ms": 209
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-28",
+  "requests": 63980,
+  "errors": 771,
+  "latency_ms": 200
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-29",
+  "requests": 66200,
+  "errors": 905,
+  "latency_ms": 238
+ },
+ {
+  "service": "payments",
+  "date": "2026-11-30",
+  "requests": 64295,
+  "errors": 789,
+  "latency_ms": 242
+ },
+ {
+  "service": "payments",
+  "date": "2026-12-01",
+  "requests": 68690,
+  "errors": 1816,
+  "latency_ms": 323
+ },
+ {
+  "service": "payments",
+  "date": "2026-12-02",
+  "requests": 51982,
+  "errors": 1531,
+  "latency_ms": 315
+ },
+ {
+  "service": "payments",
+  "date": "2026-12-03",
+  "requests": 55491,
+  "errors": 1914,
+  "latency_ms": 289
+ },
+ {
+  "service": "payments",
+  "date": "2026-12-04",
+  "requests": 67929,
+  "errors": 2439,
+  "latency_ms": 304
+ },
+ {
+  "service": "payments",
+  "date": "2026-12-05",
+  "requests": 61355,
+  "errors": 2477,
+  "latency_ms": 289
+ },
+ {
+  "service": "payments",
+  "date": "2026-12-06",
+  "requests": 58335,
+  "errors": 2571,
+  "latency_ms": 291
+ },
+ {
+  "service": "payments",
+  "date": "2026-12-07",
+  "requests": 53529,
+  "errors": 2365,
+  "latency_ms": 299
+ },
+ {
+  "service": "Search ",
+  "date": "2026-11-08",
+  "requests": 186947,
+  "errors": 1162,
+  "latency_ms": 138
+ },
+ {
+  "service": "SEARCH",
+  "date": "2026-11-09",
+  "requests": 228489,
+  "errors": 1510,
+  "latency_ms": 143
+ },
+ {
+  "service": "search",
+  "date": "2026-11-10",
+  "requests": 191683,
+  "errors": 1288,
+  "latency_ms": 134
+ },
+ {
+  "service": "Search ",
+  "date": "2026-11-11",
+  "requests": 224930,
+  "errors": 1659,
+  "latency_ms": 142
+ },
+ {
+  "service": "SEARCH",
+  "date": "2026-11-12",
+  "requests": 209321,
+  "errors": 1443,
+  "latency_ms": 143
+ },
+ {
+  "service": "search",
+  "date": "2026-11-13",
+  "requests": 186650,
+  "errors": 883,
+  "latency_ms": 133
+ },
+ {
+  "service": "Search ",
+  "date": "2026-11-14",
+  "requests": 176195,
+  "errors": 957,
+  "latency_ms": 138
+ },
+ {
+  "service": "SEARCH",
+  "date": "2026-11-15",
+  "requests": 216702,
+  "errors": 1413,
+  "latency_ms": 149
+ },
+ {
+  "service": "search",
+  "date": "2026-11-16",
+  "requests": 187499,
+  "errors": 1255,
+  "latency_ms": 138
+ },
+ {
+  "service": "Search ",
+  "date": "2026-11-17",
+  "requests": 191252,
+  "errors": 1306,
+  "latency_ms": 141
+ },
+ {
+  "service": "SEARCH",
+  "date": "2026-11-18",
+  "requests": 215218,
+  "errors": 1434,
+  "latency_ms": 134
+ },
+ {
+  "service": "search",
+  "date": "2026-11-19",
+  "requests": 218167,
+  "errors": 1671,
+  "latency_ms": 148
+ },
+ {
+  "service": "search",
+  "date": "2026-11-20",
+  "requests": 222857,
+  "errors": 1066,
+  "latency_ms": 142
+ },
+ {
+  "service": "search",
+  "date": "2026-11-21",
+  "requests": 200986,
+  "errors": 1349,
+  "latency_ms": 126
+ },
+ {
+  "service": "search",
+  "date": "2026-11-22",
+  "requests": 196244,
+  "errors": 861,
+  "latency_ms": 149
+ },
+ {
+  "service": "search",
+  "date": "2026-11-23",
+  "requests": 183653,
+  "errors": 1027,
+  "latency_ms": 153
+ },
+ {
+  "service": "search",
+  "date": "2026-11-24",
+  "requests": 210237,
+  "errors": 1341,
+  "latency_ms": 129
+ },
+ {
+  "service": "search",
+  "date": "2026-11-25",
+  "requests": 199983,
+  "errors": 1251,
+  "latency_ms": 152
+ },
+ {
+  "service": "search",
+  "date": "2026-11-26",
+  "requests": 178692,
+  "errors": 849,
+  "latency_ms": 149
+ },
+ {
+  "service": "search",
+  "date": "2026-11-27",
+  "requests": 228064,
+  "errors": 1588,
+  "latency_ms": 129
+ },
+ {
+  "service": "search",
+  "date": "2026-11-28",
+  "requests": 183433,
+  "errors": 1289,
+  "latency_ms": 150
+ },
+ {
+  "service": "search",
+  "date": "2026-11-29",
+  "requests": 222419,
+  "errors": 1621,
+  "latency_ms": 129
+ },
+ {
+  "service": "search",
+  "date": "2026-11-30",
+  "requests": 210782,
+  "errors": 1591,
+  "latency_ms": 143
+ },
+ {
+  "service": "search",
+  "date": "2026-12-01",
+  "requests": 204565,
+  "errors": 1515,
+  "latency_ms": 147
+ },
+ {
+  "service": "search",
+  "date": "2026-12-02",
+  "requests": 215413,
+  "errors": 1250,
+  "latency_ms": 148
+ },
+ {
+  "service": "search",
+  "date": "2026-12-03",
+  "requests": 184290,
+  "errors": 1106,
+  "latency_ms": 143
+ },
+ {
+  "service": "search",
+  "date": "2026-12-04",
+  "requests": 184438,
+  "errors": 878,
+  "latency_ms": 138
+ },
+ {
+  "service": "search",
+  "date": "2026-12-05",
+  "requests": 178335,
+  "errors": 1258,
+  "latency_ms": 145
+ },
+ {
+  "service": "search",
+  "date": "2026-12-06",
+  "requests": 183608,
+  "errors": 923,
+  "latency_ms": 129
+ },
+ {
+  "service": "search",
+  "date": "2026-12-07",
+  "requests": 218916,
+  "errors": 1692,
+  "latency_ms": 137
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-08",
+  "requests": 78414,
+  "errors": 607,
+  "latency_ms": 101
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-09",
+  "requests": 88185,
+  "errors": 754,
+  "latency_ms": 109
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-10",
+  "requests": 82225,
+  "errors": 755,
+  "latency_ms": 115
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-11",
+  "requests": 75095,
+  "errors": 630,
+  "latency_ms": 120
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-12",
+  "requests": 86315,
+  "errors": 630,
+  "latency_ms": 118
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-13",
+  "requests": 72413,
+  "errors": 640,
+  "latency_ms": 106
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-14",
+  "requests": 90109,
+  "errors": 1066,
+  "latency_ms": 109
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-15",
+  "requests": 69186,
+  "errors": 810,
+  "latency_ms": 109
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-16",
+  "requests": 89449,
+  "errors": 648,
+  "latency_ms": 114
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-17",
+  "requests": 70196,
+  "errors": 801,
+  "latency_ms": 105
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-18",
+  "requests": 74213,
+  "errors": 902,
+  "latency_ms": 114
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-19",
+  "requests": 69464,
+  "errors": 828,
+  "latency_ms": 103
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-20",
+  "requests": 73721,
+  "errors": null,
+  "latency_ms": 103
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-21",
+  "requests": 77322,
+  "errors": 997,
+  "latency_ms": 116
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-22",
+  "requests": 78625,
+  "errors": 793,
+  "latency_ms": 115
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-23",
+  "requests": 72708,
+  "errors": 536,
+  "latency_ms": 110
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-24",
+  "requests": 83866,
+  "errors": 1087,
+  "latency_ms": 104
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-25",
+  "requests": 77220,
+  "errors": 947,
+  "latency_ms": 112
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-26",
+  "requests": 74513,
+  "errors": 937,
+  "latency_ms": 120
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-27",
+  "requests": 83895,
+  "errors": 913,
+  "latency_ms": 121
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-28",
+  "requests": 76298,
+  "errors": 629,
+  "latency_ms": 116
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-29",
+  "requests": 81162,
+  "errors": 612,
+  "latency_ms": 101
+ },
+ {
+  "service": "notifications",
+  "date": "2026-11-30",
+  "requests": 85006,
+  "errors": 1039,
+  "latency_ms": 113
+ },
+ {
+  "service": "notifications",
+  "date": "2026-12-01",
+  "requests": 86477,
+  "errors": 839,
+  "latency_ms": 116
+ },
+ {
+  "service": "notifications",
+  "date": "2026-12-02",
+  "requests": 71050,
+  "errors": 559,
+  "latency_ms": 107
+ },
+ {
+  "service": "notifications",
+  "date": "2026-12-03",
+  "requests": 80275,
+  "errors": 693,
+  "latency_ms": 104
+ },
+ {
+  "service": "notifications",
+  "date": "2026-12-04",
+  "requests": 68968,
+  "errors": 498,
+  "latency_ms": 116
+ },
+ {
+  "service": "notifications",
+  "date": "2026-12-05",
+  "requests": 76528,
+  "errors": 752,
+  "latency_ms": 109
+ },
+ {
+  "service": "notifications",
+  "date": "2026-12-06",
+  "requests": 87922,
+  "errors": 822,
+  "latency_ms": 111
+ },
+ {
+  "service": "notifications",
+  "date": "2026-12-07",
+  "requests": 88979,
+  "errors": 762,
+  "latency_ms": 112
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-08",
+  "requests": 134624,
+  "errors": 408,
+  "latency_ms": 66
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-09",
+  "requests": 148842,
+  "errors": 384,
+  "latency_ms": 77
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-10",
+  "requests": 146186,
+  "errors": 510,
+  "latency_ms": 77
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-11",
+  "requests": 152785,
+  "errors": 548,
+  "latency_ms": 67
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-12",
+  "requests": 145110,
+  "errors": 538,
+  "latency_ms": 71
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-13",
+  "requests": 137614,
+  "errors": 424,
+  "latency_ms": 67
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-14",
+  "requests": 171435,
+  "errors": 466,
+  "latency_ms": 65
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-15",
+  "requests": 159314,
+  "errors": 563,
+  "latency_ms": 77
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-16",
+  "requests": 152521,
+  "errors": 503,
+  "latency_ms": 65
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-17",
+  "requests": 163936,
+  "errors": 463,
+  "latency_ms": 68
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-18",
+  "requests": 167438,
+  "errors": 608,
+  "latency_ms": 73
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-19",
+  "requests": 140701,
+  "errors": 450,
+  "latency_ms": 65
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-20",
+  "requests": 134233,
+  "errors": 294,
+  "latency_ms": 73
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-21",
+  "requests": 136404,
+  "errors": 483,
+  "latency_ms": 70
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-22",
+  "requests": 156602,
+  "errors": 528,
+  "latency_ms": 65
+ },
+ {
+  "service": "catalog",
+  "date": "31-11-2026",
+  "requests": 129697,
+  "errors": 402,
+  "latency_ms": 73
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-24",
+  "requests": 166015,
+  "errors": 449,
+  "latency_ms": 68
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-25",
+  "requests": 172189,
+  "errors": 450,
+  "latency_ms": 74
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-26",
+  "requests": 137060,
+  "errors": 516,
+  "latency_ms": 67
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-27",
+  "requests": 141829,
+  "errors": 371,
+  "latency_ms": 75
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-28",
+  "requests": 162894,
+  "errors": 429,
+  "latency_ms": 72
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-29",
+  "requests": 144180,
+  "errors": 321,
+  "latency_ms": 64
+ },
+ {
+  "service": "catalog",
+  "date": "2026-11-30",
+  "requests": 167109,
+  "errors": 508,
+  "latency_ms": 69
+ },
+ {
+  "service": "catalog",
+  "date": "2026-12-01",
+  "requests": 168170,
+  "errors": 472,
+  "latency_ms": 75
+ },
+ {
+  "service": "catalog",
+  "date": "2026-12-02",
+  "requests": 133342,
+  "errors": 381,
+  "latency_ms": 70
+ },
+ {
+  "service": "catalog",
+  "date": "2026-12-03",
+  "requests": 136074,
+  "errors": 506,
+  "latency_ms": 67
+ },
+ {
+  "service": "catalog",
+  "date": "2026-12-04",
+  "requests": 172330,
+  "errors": 467,
+  "latency_ms": 71
+ },
+ {
+  "service": "catalog",
+  "date": "2026-12-05",
+  "requests": 132116,
+  "errors": 293,
+  "latency_ms": 74
+ },
+ {
+  "service": "catalog",
+  "date": "2026-12-06",
+  "requests": 133275,
+  "errors": 492,
+  "latency_ms": 73
+ },
+ {
+  "service": "catalog",
+  "date": "2026-12-07",
+  "requests": 156600,
+  "errors": 445,
+  "latency_ms": 66
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-08",
+  "requests": 43321,
+  "errors": 583,
+  "latency_ms": 274
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-09",
+  "requests": 48989,
+  "errors": 588,
+  "latency_ms": 238
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-10",
+  "requests": 50865,
+  "errors": 795,
+  "latency_ms": 252
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-11",
+  "requests": 43429,
+  "errors": 795,
+  "latency_ms": 237
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-12",
+  "requests": 57139,
+  "errors": 968,
+  "latency_ms": 280
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-13",
+  "requests": 54120,
+  "errors": 691,
+  "latency_ms": 264
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-14",
+  "requests": 44419,
+  "errors": 689,
+  "latency_ms": 267
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-15",
+  "requests": 52819,
+  "errors": 773,
+  "latency_ms": 244
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-16",
+  "requests": 51676,
+  "errors": 814,
+  "latency_ms": 281
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-17",
+  "requests": 56289,
+  "errors": 749,
+  "latency_ms": 238
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-18",
+  "requests": 49701,
+  "errors": 906,
+  "latency_ms": 280
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-19",
+  "requests": 51781,
+  "errors": 823,
+  "latency_ms": 251
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-20",
+  "requests": 54131,
+  "errors": 963,
+  "latency_ms": 274
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-21",
+  "requests": 53751,
+  "errors": 999999,
+  "latency_ms": 258
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-22",
+  "requests": 52980,
+  "errors": 736,
+  "latency_ms": 252
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-23",
+  "requests": 45182,
+  "errors": 824,
+  "latency_ms": 260
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-24",
+  "requests": 47649,
+  "errors": 672,
+  "latency_ms": 252
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-25",
+  "requests": 50757,
+  "errors": 972,
+  "latency_ms": 253
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-26",
+  "requests": 50202,
+  "errors": 660,
+  "latency_ms": 266
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-27",
+  "requests": 48402,
+  "errors": 727,
+  "latency_ms": 242
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-28",
+  "requests": 45855,
+  "errors": 742,
+  "latency_ms": 286
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-29",
+  "requests": 44989,
+  "errors": 751,
+  "latency_ms": 280
+ },
+ {
+  "service": "checkout",
+  "date": "2026-11-30",
+  "requests": 51664,
+  "errors": 731,
+  "latency_ms": 265
+ },
+ {
+  "service": "checkout",
+  "date": "2026-12-01",
+  "requests": 48531,
+  "errors": 838,
+  "latency_ms": 262
+ },
+ {
+  "service": "checkout",
+  "date": "2026-12-02",
+  "requests": 46127,
+  "errors": 726,
+  "latency_ms": 281
+ },
+ {
+  "service": "checkout",
+  "date": "2026-12-03",
+  "requests": 42610,
+  "errors": 695,
+  "latency_ms": 240
+ },
+ {
+  "service": "checkout",
+  "date": "2026-12-04",
+  "requests": 53422,
+  "errors": 622,
+  "latency_ms": 270
+ },
+ {
+  "service": "checkout",
+  "date": "2026-12-05",
+  "requests": 56338,
+  "errors": 717,
+  "latency_ms": 278
+ },
+ {
+  "service": "checkout",
+  "date": "2026-12-06",
+  "requests": 46036,
+  "errors": 860,
+  "latency_ms": 246
+ },
+ {
+  "service": "checkout",
+  "date": "2026-12-07",
+  "requests": 44445,
+  "errors": 756,
+  "latency_ms": 258
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-08",
+  "requests": 19706,
+  "errors": 310,
+  "latency_ms": 875
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-09",
+  "requests": 17766,
+  "errors": 319,
+  "latency_ms": 838
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-10",
+  "requests": 22472,
+  "errors": 583,
+  "latency_ms": 771
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-11",
+  "requests": 22219,
+  "errors": 458,
+  "latency_ms": 818
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-15",
+  "requests": 21675,
+  "errors": 497,
+  "latency_ms": 735
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-16",
+  "requests": 20856,
+  "errors": 501,
+  "latency_ms": 797
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-17",
+  "requests": 21883,
+  "errors": 426,
+  "latency_ms": 805
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-18",
+  "requests": 20273,
+  "errors": 339,
+  "latency_ms": 868
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-19",
+  "requests": 22000,
+  "errors": 395,
+  "latency_ms": 859
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-20",
+  "requests": 21525,
+  "errors": 492,
+  "latency_ms": 800
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-21",
+  "requests": 19940,
+  "errors": 366,
+  "latency_ms": 845
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-22",
+  "requests": 18583,
+  "errors": 298,
+  "latency_ms": 879
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-23",
+  "requests": 17935,
+  "errors": 308,
+  "latency_ms": 819
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-24",
+  "requests": 20188,
+  "errors": 412,
+  "latency_ms": 855
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-25",
+  "requests": 17725,
+  "errors": 319,
+  "latency_ms": 744
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-26",
+  "requests": 19750,
+  "errors": 411,
+  "latency_ms": 800
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-27",
+  "requests": 21428,
+  "errors": 426,
+  "latency_ms": 804
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-28",
+  "requests": 19694,
+  "errors": 369,
+  "latency_ms": 838
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-29",
+  "requests": 19019,
+  "errors": 434,
+  "latency_ms": 791
+ },
+ {
+  "service": "reports",
+  "date": "2026-11-30",
+  "requests": 19056,
+  "errors": 403,
+  "latency_ms": 788
+ },
+ {
+  "service": "reports",
+  "date": "2026-12-01",
+  "requests": 22343,
+  "errors": 561,
+  "latency_ms": 821
+ },
+ {
+  "service": "reports",
+  "date": "2026-12-02",
+  "requests": 20180,
+  "errors": 290,
+  "latency_ms": 747
+ },
+ {
+  "service": "reports",
+  "date": "2026-12-03",
+  "requests": 21421,
+  "errors": 1221,
+  "latency_ms": 766
+ },
+ {
+  "service": "reports",
+  "date": "2026-12-04",
+  "requests": 18138,
+  "errors": 1048,
+  "latency_ms": 729
+ },
+ {
+  "service": "reports",
+  "date": "2026-12-05",
+  "requests": 19465,
+  "errors": 1128,
+  "latency_ms": 750
+ },
+ {
+  "service": "reports",
+  "date": "2026-12-06",
+  "requests": 22308,
+  "errors": 1340,
+  "latency_ms": 769
+ },
+ {
+  "service": "reports",
+  "date": "2026-12-07",
+  "requests": 21237,
+  "errors": 1383,
+  "latency_ms": 816
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-08",
+  "requests": 327892,
+  "errors": 636,
+  "latency_ms": 43
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-09",
+  "requests": 318082,
+  "errors": 815,
+  "latency_ms": 41
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-10",
+  "requests": 284606,
+  "errors": 586,
+  "latency_ms": 39
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-11",
+  "requests": 301526,
+  "errors": 562,
+  "latency_ms": 40
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-12",
+  "requests": 269847,
+  "errors": 499,
+  "latency_ms": 42
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-13",
+  "requests": 283755,
+  "errors": 553,
+  "latency_ms": 44
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-14",
+  "requests": 277818,
+  "errors": 599,
+  "latency_ms": 41
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-15",
+  "requests": "312,450",
+  "errors": 472,
+  "latency_ms": 40
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-16",
+  "requests": 336989,
+  "errors": 763,
+  "latency_ms": -1
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-17",
+  "requests": 318262,
+  "errors": 553,
+  "latency_ms": 41
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-18",
+  "requests": 269987,
+  "errors": 474,
+  "latency_ms": 42
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-19",
+  "requests": 339102,
+  "errors": 745,
+  "latency_ms": 40
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-20",
+  "requests": 337790,
+  "errors": 545,
+  "latency_ms": 42
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-21",
+  "requests": 258576,
+  "errors": 622,
+  "latency_ms": 38
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-22",
+  "requests": 307202,
+  "errors": 609,
+  "latency_ms": 42
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-23",
+  "requests": 290130,
+  "errors": 432,
+  "latency_ms": 38
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-24",
+  "requests": 261745,
+  "errors": 484,
+  "latency_ms": 44
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-25",
+  "requests": 302963,
+  "errors": 782,
+  "latency_ms": 40
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-26",
+  "requests": 269730,
+  "errors": 634,
+  "latency_ms": 36
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-27",
+  "requests": 330965,
+  "errors": 741,
+  "latency_ms": 37
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-28",
+  "requests": 334889,
+  "errors": 839,
+  "latency_ms": 41
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-29",
+  "requests": 303062,
+  "errors": 587,
+  "latency_ms": 38
+ },
+ {
+  "service": "gateway",
+  "date": "2026-11-30",
+  "requests": 285301,
+  "errors": 727,
+  "latency_ms": 38
+ },
+ {
+  "service": "gateway",
+  "date": "2026-12-01",
+  "requests": 274336,
+  "errors": 679,
+  "latency_ms": 37
+ },
+ {
+  "service": "gateway",
+  "date": "2026-12-02",
+  "requests": 320954,
+  "errors": 451,
+  "latency_ms": 43
+ },
+ {
+  "service": "gateway",
+  "date": "2026-12-03",
+  "requests": 280541,
+  "errors": 595,
+  "latency_ms": 36
+ },
+ {
+  "service": "gateway",
+  "date": "2026-12-04",
+  "requests": 319812,
+  "errors": 455,
+  "latency_ms": 42
+ },
+ {
+  "service": "gateway",
+  "date": "2026-12-05",
+  "requests": 305248,
+  "errors": 708,
+  "latency_ms": 39
+ },
+ {
+  "service": "gateway",
+  "date": "2026-12-06",
+  "requests": 322374,
+  "errors": 493,
+  "latency_ms": 42
+ },
+ {
+  "service": "gateway",
+  "date": "2026-12-07",
+  "requests": 276937,
+  "errors": 536,
+  "latency_ms": 37
+ },
+ {
+  "service": "auth",
+  "date": "2026-12-01",
+  "requests": 113040,
+  "errors": 349,
+  "latency_ms": 90
+ },
+ {
+  "service": "catalog",
+  "date": "2026-12-02",
+  "requests": 99999,
+  "errors": 10,
+  "latency_ms": 70
+ },
+ {
+  "service": "",
+  "date": "2026-12-03",
+  "requests": 5,
+  "errors": 0,
+  "latency_ms": 10
+ }
+]
